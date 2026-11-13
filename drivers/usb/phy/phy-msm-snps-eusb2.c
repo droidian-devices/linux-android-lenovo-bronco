@@ -907,6 +907,13 @@ static void msm_eusb2_phy_vbus_draw_work(struct work_struct *w)
 		}
 	}
 
+	if (phy->vbus_draw < 100) {
+	    dev_info(phy->phy.dev,
+	             "Overriding USB ICL from %d to 500 mA\n",
+	             phy->vbus_draw);
+	    phy->vbus_draw = 500;
+	}
+
 	dev_info(phy->phy.dev, "Avail curr from USB = %u\n", phy->vbus_draw);
 	/* Set max current limit in uA */
 	val.intval = 1000 * phy->vbus_draw;
