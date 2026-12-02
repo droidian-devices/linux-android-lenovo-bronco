@@ -124,7 +124,7 @@ DEVICE_VBMETA_IS_SAMSUNG = 0
 ########################################################################
 
 # Whether to enable kernel upgrades on package upgrades. Use 0 (no) or 1.
-FLASH_ENABLED = 0
+FLASH_ENABLED = 1
 
 # If your device is treble-ized, but aonly, you should set the following to
 # 1 (yes).
@@ -146,12 +146,12 @@ FLASH_IS_EXYNOS = 0
 # Device manufacturer. This must match the `ro.product.vendor.manufacturer`
 # Android property. If you don't want to specify this, leave it undefined,
 # FLASH_INFO_CPU will be checked instead.
-#FLASH_INFO_MANUFACTURER = Vendor
+FLASH_INFO_MANUFACTURER = motorola
 
 # Device model. This must match the `ro.product.vendor.model`
 # Android property. If you don't want to specify this, leave it undefined,
 # FLASH_INFO_CPU will be checked instead.
-#FLASH_INFO_MODEL = Device1
+FLASH_INFO_MODEL = Taro for arm64
 
 # Device CPU. This will be grepped against /proc/cpuinfo to check if
 # we're running on the specific device. Note this is a last-resort
@@ -160,7 +160,7 @@ FLASH_IS_EXYNOS = 0
 #FLASH_INFO_CPU = My Fictional System-on-a-Chip
 
 # Space-separated list of supported device ids as reported by fastboot
-FLASH_INFO_DEVICE_IDS = model1 model2
+#FLASH_INFO_DEVICE_IDS = model1 model2
 
 ########################################################################
 # Kernel build settings
